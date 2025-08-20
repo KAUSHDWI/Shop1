@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1008588892343",
+    "project_id": "shop12-6f305",
+    "storage_bucket": "shop12-6f305.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008588892343:android:caaf2617c07e342f320532",
+        "android_client_info": {
+          "package_name": "com.example.shop1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXt4aCNkjvhwMdxXDn2fGV8_oXLZKk9yE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
